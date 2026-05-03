@@ -2,8 +2,6 @@
 
 A full-stack team task manager with role-based access control, project management, kanban boards, and real-time progress tracking.
 
-## 🚀 Live Demo
-> Deploy to Railway and add your URL here.
 
 ## ✨ Features
 - **Authentication** — JWT-based signup/login; first user auto-becomes Admin
@@ -37,13 +35,6 @@ npm start
 # → http://localhost:3000
 ```
 
-## 🌐 Deploy to Railway
-
-1. Push code to GitHub
-2. Go to [railway.app](https://railway.app) → New Project → Deploy from GitHub
-3. Select your repo → Railway auto-detects Node.js
-4. Set env variable: `JWT_SECRET=your_secret_here`
-5. Done! Your live URL appears in the Railway dashboard.
 
 ## 🔑 API Endpoints
 
